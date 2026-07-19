@@ -1,0 +1,21 @@
+{
+  "geometry": {
+    "nb_sides": 3,
+    "trace_spacing": 0.2,
+    "board_dimensions": [45,45,1.6],
+    "is_chamfer": true,
+    "nb_layers": 4,
+    "copper_thickness": 35.0
+  },
+  "materials": {
+    "board_material": "FR-4"
+  },
+  "electrical": {
+    "input_current": 1.0
+  },
+  "environment": {
+    "ambient_pressure": 0.0001,
+    "outside_temp": 293.15,
+    "chamber_dimensions": [67.5, 65.0, 0.0]
+  }
+}
